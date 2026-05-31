@@ -1,0 +1,44 @@
+# Environment
+.env
+.env.*
+
+# Databases
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+.testdeps/
+
+# Node
+node_modules/
+dist/
+
+# Logs
+*.log
+logs/
+
+# Deploy artifacts & packages
+*.tar.gz
+*.zip
+deploy_bug3_dataflow_templates/
+deploy_two_bugfixes/
+mcp/
+
+# Secrets & admin files
+flowcraft_admin.txt
+scp
+
+# Screenshots
+*.png
+*.jpg
+
+# OS
+.DS_Store
+Thumbs.db

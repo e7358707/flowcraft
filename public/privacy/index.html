@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080811" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Politica de privacidad - FlowCraft</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #080811;
+        color: #eef1ff;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background:
+          linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px),
+          radial-gradient(circle at 16% 10%, rgba(255,85,0,.18), transparent 32%),
+          radial-gradient(circle at 82% 18%, rgba(0,212,170,.09), transparent 34%),
+          #080811;
+        background-size: 40px 40px, 40px 40px, auto, auto, auto;
+      }
+      main {
+        width: min(920px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 56px 0 72px;
+        line-height: 1.65;
+      }
+      header {
+        border-bottom: 1px solid rgba(255,255,255,.12);
+        margin-bottom: 28px;
+        padding-bottom: 22px;
+      }
+      h1 {
+        margin: 0 0 10px;
+        color: #ff6a1a;
+        font-size: clamp(34px, 6vw, 56px);
+        line-height: 1.05;
+      }
+      h2 {
+        margin: 32px 0 10px;
+        color: #aeb6ff;
+        font-size: 20px;
+      }
+      h3 {
+        margin: 18px 0 6px;
+        color: #00d4aa;
+        font-size: 15px;
+      }
+      p, li { color: #cfd3f6; }
+      a { color: #00d4aa; }
+      ul, ol { padding-left: 22px; }
+      .meta {
+        color: #8287b0;
+        font-size: 14px;
+      }
+      .summary {
+        border: 1px solid rgba(255,255,255,.13);
+        border-radius: 12px;
+        background: rgba(255,255,255,.04);
+        padding: 18px 20px;
+      }
+      .fact-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 12px;
+        margin: 18px 0 4px;
+      }
+      .fact {
+        border: 1px solid rgba(255,255,255,.10);
+        border-radius: 10px;
+        background: rgba(0,0,0,.18);
+        padding: 14px;
+      }
+      .fact strong {
+        display: block;
+        color: #ff8a3d;
+        margin-bottom: 4px;
+      }
+      code {
+        color: #ff9b5f;
+        word-break: break-word;
+      }
+      .notice {
+        border-left: 3px solid #ff6a1a;
+        background: rgba(255,85,0,.08);
+        padding: 12px 14px;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Politica de privacidad</h1>
+        <p class="meta">FlowCraft - vigente desde el 23 de mayo de 2026</p>
+      </header>
+
+      <section class="summary">
+        <p>
+          FlowCraft es una aplicacion privada de automatizacion visual. Permite que el usuario
+          conecte servicios externos, guarde credenciales y ejecute flujos definidos por el propio
+          usuario. Esta politica describe con precision que datos se tratan, para que se usan y como
+          se pueden eliminar.
+        </p>
+      </section>
+
+      <div class="fact-grid">
+        <div class="fact">
+          <strong>Responsable del proyecto</strong>
+          FlowCraft / cuenta operativa: <a href="mailto:e735807@gmail.com">e735807@gmail.com</a>
+        </div>
+        <div class="fact">
+          <strong>Sitio oficial</strong>
+          <a href="https://flowcraftspace.com/">https://flowcraftspace.com/</a>
+        </div>
+        <div class="fact">
+          <strong>Eliminacion de datos</strong>
+          <a href="https://flowcraftspace.com/data-deletion/">https://flowcraftspace.com/data-deletion/</a>
+        </div>
+      </div>
+
+      <h2>1. Datos que FlowCraft puede tratar</h2>
+      <p>FlowCraft puede tratar las siguientes categorias de datos, siempre vinculadas al uso de la aplicacion:</p>
+      <ul>
+        <li>Datos de cuenta: usuario, correo cuando se inicia sesion con Google, fecha de creacion y ultimo acceso.</li>
+        <li>Datos de autenticacion: cookies esenciales de sesion, tokens internos y preferencias necesarias para mantener la sesion activa.</li>
+        <li>Credenciales de conectores: API keys, OAuth access token, OAuth refresh token cuando aplique, nombres de credencial y configuracion del servicio.</li>
+        <li>Datos de flujos: nodos, parametros, conexiones, programaciones, resultados de ejecucion y errores tecnicos.</li>
+        <li>Contenido operativo: textos, URLs, captions, mensajes o archivos que el usuario decida enviar mediante un flujo.</li>
+      </ul>
+
+      <h2>2. Datos de Meta e Instagram</h2>
+      <p>
+        Si el usuario conecta Instagram o servicios de Meta, FlowCraft puede almacenar y usar datos
+        estrictamente necesarios para ejecutar los flujos configurados:
+      </p>
+      <ul>
+        <li><strong>Instagram Business Account ID</strong> o identificadores equivalentes entregados por Meta.</li>
+        <li><strong>access token</strong> y datos tecnicos de OAuth necesarios para llamar la API autorizada.</li>
+        <li>Permisos concedidos por el usuario durante el flujo de autorizacion.</li>
+        <li>IDs de publicaciones o resultados devueltos por la API cuando se ejecuta una accion.</li>
+      </ul>
+      <p>
+        No publicamos contenido ni accedemos a una cuenta social sin una accion configurada por el usuario.
+        FlowCraft no extrae contactos, mensajes privados ni informacion no necesaria para el flujo autorizado.
+      </p>
+
+      <h2>3. Finalidad del tratamiento</h2>
+      <ul>
+        <li>Autenticar usuarios y proteger el acceso a la aplicacion.</li>
+        <li>Guardar credenciales para no pedirlas en cada ejecucion.</li>
+        <li>Ejecutar automatizaciones creadas por el usuario.</li>
+        <li>Mostrar historial de ejecuciones, errores y estado de conectores.</li>
+        <li>Permitir desconectar servicios y eliminar credenciales guardadas.</li>
+      </ul>
+
+      <h2>4. Cookies y almacenamiento local</h2>
+      <p>
+        FlowCraft usa cookies esenciales de sesion para mantener al usuario autenticado de forma segura.
+        Tambien puede usar almacenamiento local del navegador para recordar que el usuario ya acepto el
+        aviso de privacidad y cookies. No usamos cookies de publicidad, retargeting ni seguimiento de terceros.
+      </p>
+
+      <h2>5. Comparticion de datos</h2>
+      <p>
+        No vendemos datos personales. No compartimos credenciales con terceros para fines comerciales.
+        Los datos solo se envian a servicios externos cuando el usuario conecta ese servicio y ejecuta
+        una accion que requiere llamar su API, por ejemplo publicar una imagen, enviar un mensaje o leer
+        datos autorizados.
+      </p>
+
+      <h2>6. Conservacion</h2>
+      <ul>
+        <li>Las credenciales se conservan hasta que el usuario las desconecta o solicita su eliminacion.</li>
+        <li>Los flujos y registros de ejecucion se conservan para operar, auditar y depurar automatizaciones.</li>
+        <li>Las copias de seguridad y logs tecnicos pueden retener informacion durante ciclos operativos limitados.</li>
+      </ul>
+
+      <h2>7. Eliminacion de datos</h2>
+      <p>
+        El usuario puede eliminar credenciales desde FlowCraft o solicitar eliminacion escribiendo a
+        <a href="mailto:e735807@gmail.com?subject=Eliminar%20datos%20FlowCraft">e735807@gmail.com</a>.
+        Las instrucciones completas estan disponibles en
+        <a href="https://flowcraftspace.com/data-deletion/">https://flowcraftspace.com/data-deletion/</a>.
+      </p>
+
+      <h2>8. Seguridad</h2>
+      <p>
+        FlowCraft usa autenticacion, cookies de sesion, controles de acceso por usuario y almacenamiento
+        protegido de credenciales para reducir riesgos. El usuario debe guardar sus claves con cuidado y
+        revocar permisos desde el proveedor externo si sospecha uso no autorizado.
+      </p>
+
+      <h2>9. Cambios a esta politica</h2>
+      <p>
+        Si FlowCraft cambia de forma relevante el uso de datos, esta pagina se actualizara y se indicara
+        una nueva fecha de vigencia.
+      </p>
+
+      <section class="notice">
+        <p>
+          Contacto de privacidad: <a href="mailto:e735807@gmail.com">e735807@gmail.com</a>.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

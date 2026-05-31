@@ -1,0 +1,10 @@
+[Unit]
+Description=FlowCraft database backup
+After=flowcraft.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/flowcraft-backup
+User=root
+StandardOutput=journal
+StandardError=journal

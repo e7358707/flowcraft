@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080811" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Eliminacion de datos - FlowCraft</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #080811;
+        color: #eef1ff;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background:
+          linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px),
+          radial-gradient(circle at 16% 10%, rgba(255,85,0,.18), transparent 32%),
+          radial-gradient(circle at 82% 18%, rgba(0,212,170,.09), transparent 34%),
+          #080811;
+        background-size: 40px 40px, 40px 40px, auto, auto, auto;
+      }
+      main {
+        width: min(920px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 56px 0 72px;
+        line-height: 1.65;
+      }
+      header {
+        border-bottom: 1px solid rgba(255,255,255,.12);
+        margin-bottom: 28px;
+        padding-bottom: 22px;
+      }
+      h1 {
+        margin: 0 0 10px;
+        color: #ff6a1a;
+        font-size: clamp(34px, 6vw, 56px);
+        line-height: 1.05;
+      }
+      h2 {
+        margin: 32px 0 10px;
+        color: #aeb6ff;
+        font-size: 20px;
+      }
+      p, li { color: #cfd3f6; }
+      a { color: #00d4aa; }
+      ul, ol { padding-left: 22px; }
+      .meta {
+        color: #8287b0;
+        font-size: 14px;
+      }
+      .summary {
+        border: 1px solid rgba(255,255,255,.13);
+        border-radius: 12px;
+        background: rgba(255,255,255,.04);
+        padding: 18px 20px;
+      }
+      .box {
+        border: 1px solid rgba(255,255,255,.10);
+        border-radius: 10px;
+        background: rgba(0,0,0,.18);
+        padding: 16px;
+        margin: 14px 0;
+      }
+      code {
+        color: #ff9b5f;
+        word-break: break-word;
+      }
+      .warning {
+        border-left: 3px solid #ff6a1a;
+        background: rgba(255,85,0,.08);
+        padding: 12px 14px;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Eliminacion de datos de usuario</h1>
+        <p class="meta">FlowCraft - Data Deletion Instructions URL - vigente desde el 23 de mayo de 2026</p>
+      </header>
+
+      <section class="summary">
+        <p>
+          Esta pagina explica como un usuario puede eliminar o solicitar la eliminacion de los datos
+          almacenados por FlowCraft, incluyendo datos de Meta e Instagram autorizados mediante OAuth.
+        </p>
+      </section>
+
+      <h2>1. Eliminar datos guardados en FlowCraft</h2>
+      <ol>
+        <li>Inicia sesion en <a href="https://flowcraftspace.com/">https://flowcraftspace.com/</a>.</li>
+        <li>Abre el panel <strong>Credenciales</strong>.</li>
+        <li>Selecciona el servicio conectado, por ejemplo Instagram.</li>
+        <li>Presiona <strong>Desconectar</strong> para eliminar la credencial guardada.</li>
+        <li>Si tambien quieres eliminar flujos, ejecuciones o la cuenta completa, envia la solicitud por correo como se indica abajo.</li>
+      </ol>
+
+      <h2>2. Solicitar eliminacion por correo</h2>
+      <div class="box">
+        <p>
+          Envia un correo a
+          <a href="mailto:e735807@gmail.com?subject=Eliminar%20datos%20FlowCraft">e735807@gmail.com</a>
+          con el asunto <code>Eliminar datos FlowCraft</code>.
+        </p>
+        <p>Incluye:</p>
+        <ul>
+          <li>Correo o usuario con el que inicias sesion.</li>
+          <li>Servicio que quieres eliminar, por ejemplo Instagram, Google o Telegram.</li>
+          <li>Si solicitas eliminar solo credenciales o tambien flujos, ejecuciones y cuenta.</li>
+        </ul>
+      </div>
+
+      <h2>3. Desvincular FlowCraft desde Meta</h2>
+      <p>
+        Para revocar permisos desde Meta, entra a la configuracion de tu cuenta de Facebook o Instagram,
+        busca la seccion de apps/sitios web conectados y elimina el acceso de FlowCraft o de la app
+        vinculada. Esto revoca permisos futuros desde Meta.
+      </p>
+
+      <h2>4. Que datos se eliminan</h2>
+      <ul>
+        <li><strong>Credenciales activas:</strong> tokens OAuth, API keys, refresh tokens cuando existan y nombres de credencial.</li>
+        <li><strong>Datos de Meta/Instagram:</strong> access token, Instagram Business Account ID e identificadores tecnicos asociados a la conexion.</li>
+        <li><strong>Flujos y configuraciones:</strong> nodos, parametros, programaciones y conexiones cuando el usuario solicita borrar su cuenta o proyecto.</li>
+        <li><strong>Historial de ejecuciones:</strong> registros de ejecucion, errores y salidas guardadas por FlowCraft.</li>
+      </ul>
+
+      <h2>5. Plazos de eliminacion</h2>
+      <ul>
+        <li>Credenciales activas eliminadas desde la interfaz: eliminacion inmediata en la base de datos principal.</li>
+        <li>Solicitudes por correo: confirmacion de recepcion dentro de 7 dias naturales.</li>
+        <li>Eliminacion de cuenta, flujos e historial: hasta 30 dias naturales despues de verificar la solicitud.</li>
+        <li>Copias de seguridad y logs tecnicos: pueden permanecer hasta 90 dias por seguridad, auditoria y recuperacion operativa.</li>
+      </ul>
+
+      <h2>6. Alcance y limitaciones</h2>
+      <p class="warning">
+        No elimina automaticamente contenido que ya fue publicado en Instagram, Facebook u otros servicios externos.
+        Para borrar publicaciones, mensajes o archivos ya enviados a terceros, debes hacerlo desde la plataforma correspondiente.
+      </p>
+      <p>
+        FlowCraft tampoco puede borrar datos que Meta, Google, Telegram u otros proveedores conserven bajo sus propias politicas.
+        Si revocas acceso en un proveedor externo, FlowCraft dejara de poder ejecutar acciones nuevas con esa conexion.
+      </p>
+
+      <h2>7. Contacto</h2>
+      <p>
+        Contacto para privacidad y eliminacion de datos:
+        <a href="mailto:e735807@gmail.com?subject=Eliminar%20datos%20FlowCraft">e735807@gmail.com</a>.
+      </p>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="FlowCraft favicon">
+  <title>FlowCraft</title>
+  <defs>
+    <linearGradient id="flowcraft-bg" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF5500"/>
+      <stop offset="1" stop-color="#CC2200"/>
+    </linearGradient>
+    <filter id="flowcraft-glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 1 0 0.22 0 0 0.33 0 0 0 0 0 0 0 0 0.7 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#080811"/>
+  <rect x="8" y="8" width="48" height="48" rx="14" fill="url(#flowcraft-bg)" filter="url(#flowcraft-glow)"/>
+  <path d="M21 20h9v9h-9zM34 29h9v9h-9zM25.5 29v6.5A4.5 4.5 0 0 0 30 40h4" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 24.5h4A4.5 4.5 0 0 1 38.5 29" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+</svg>
